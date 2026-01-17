@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+:root {
+  /* --- LIGHT THEME (Default) --- */
+  
+  /* Brand Colors */
+  --color-primary: #059669;       /* Emerald 600 - Main brand color */
+  --color-primary-hover: #047857; /* Emerald 700 - Hover state */
+  --color-primary-light: #d1fae5; /* Emerald 100 - Subtle backgrounds */
+  
+  --color-accent: #f59e0b;        /* Amber 500 - Stars, Badges, Alerts */
+
+  /* UI Colors (Neutrals based on Stone/Gray) */
+  --color-background: #fafaf9;    /* Stone 50 - Main page background */
+  --color-surface: #ffffff;       /* White - Cards, Modals, Navbar */
+  
+  --color-foreground: #111827;    /* Gray 900 - Main text, Headings */
+  --color-muted: #6b7280;         /* Gray 500 - Secondary text, Icons */
+  
+  --color-border: #e5e7eb;        /* Gray 200 - Input borders, Dividers */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* --- DARK THEME --- */
+
+    /* Brand Colors */
+    --color-primary: #10b981;       /* Emerald 500 - Lighter for contrast */
+    --color-primary-hover: #34d399; /* Emerald 400 */
+    --color-primary-light: #064e3b; /* Emerald 900 - Dark backgrounds */
+    
+    --color-accent: #fbbf24;        /* Amber 400 */
+
+    /* UI Colors */
+    --color-background: #0c0a09;    /* Stone 950 - Very dark background */
+    --color-surface: #1c1917;       /* Stone 900 - Card background */
+    
+    --color-foreground: #e7e5e4;    /* Stone 200 - Main text */
+    --color-muted: #a8a29e;         /* Stone 400 - Secondary text */
+    
+    --color-border: #292524;        /* Stone 800 - Subtle borders */
+  }
+}
+
+@theme inline {
+  /* Map the CSS variables above to Tailwind utility classes */
+  
+  /* Core Mapping */
+  --color-background: var(--color-background);
+  --color-foreground: var(--color-foreground);
+
+  /* Primary Brand Palette (e.g., bg-primary, text-primary) */
+  --color-primary: var(--color-primary);
+  --color-primary-hover: var(--color-primary-hover);
+  --color-primary-light: var(--color-primary-light);
+
+  /* Accent Palette */
+  --color-accent: var(--color-accent);
+
+  /* Semantic UI Palette */
+  --color-surface: var(--color-surface);
+  --color-muted: var(--color-muted);
+  --color-border: var(--color-border);
+
+  /* Font Configuration */
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+
+
+
+
+
+
+@import "tailwindcss";
+
+:root {
+  /* --- LIGHT THEME (Daylight Riverbank) --- */
+  
+  /* Brand Colors - River Teal */
+  --color-primary: #0d9488;       /* Teal 600 - Flowing water vibe */
+  --color-primary-hover: #0f766e; /* Teal 700 - Deeper current */
+  --color-primary-light: #ccfbf1; /* Teal 100 - Shallow water */
+  
+  /* Accent Color - Heritage Gold */
+  --color-accent: #d97706;        /* Amber 600 - Bronze/Antique feel */
+
+  /* UI Colors - Stone & Slate */
+  --color-background: #f8fafc;    /* Slate 50 - Pale stone/clear water */
+  --color-surface: #ffffff;       /* White - Paper/Parchment */
+  
+  --color-foreground: #0f172a;    /* Slate 900 - Deep charcoal (Ink) */
+  --color-muted: #64748b;         /* Slate 500 - Weathered stone */
+  
+  --color-border: #e2e8f0;        /* Slate 200 - Light sediment */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* --- DARK THEME (Deep River Heritage) --- */
+
+    /* Brand Colors - Glowing River */
+    --color-primary: #2dd4bf;       /* Teal 400 - Brighter for visibility */
+    --color-primary-hover: #5eead4; /* Teal 300 */
+    --color-primary-light: #115e59; /* Teal 900 - Dark water background */
+    
+    /* Accent Color - Heritage Gold */
+    --color-accent: #fbbf24;        /* Amber 400 - Shining artifact */
+
+    /* UI Colors - Night Stone */
+    --color-background: #020617;    /* Slate 950 - Deepest river bed */
+    --color-surface: #1e293b;       /* Slate 800 - Dark basalt */
+    
+    --color-foreground: #f1f5f9;    /* Slate 100 - Moonlight on water */
+    --color-muted: #94a3b8;         /* Slate 400 - Damp stone */
+    
+    --color-border: #334155;        /* Slate 700 - Faded boundary */
+  }
+}
+
+@theme inline {
+  /* Map the CSS variables above to Tailwind utility classes */
+  
+  /* Core Mapping */
+  --color-background: var(--color-background);
+  --color-foreground: var(--color-foreground);
+
+  /* Primary Brand Palette */
+  --color-primary: var(--color-primary);
+  --color-primary-hover: var(--color-primary-hover);
+  --color-primary-light: var(--color-primary-light);
+
+  /* Accent Palette */
+  --color-accent: var(--color-accent);
+
+  /* Semantic UI Palette */
+  --color-surface: var(--color-surface);
+  --color-muted: var(--color-muted);
+  --color-border: var(--color-border);
+
+  /* Font Configuration */
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
